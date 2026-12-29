@@ -1,0 +1,8 @@
+[
+ {"number":11,"title":"Opening hook: mark the lens reveal on the first narration beat","state":"open","labels":[{"name":"story"},{"name":"priority"},{"name":"estimate:15m"}],"comments":1},
+ {"number":12,"title":"Fix stretched arms on the lantern courier","state":"open","labels":[{"name":"character"},{"name":"bug"},{"name":"estimate:20m"}],"comments":3},
+ {"number":13,"title":"Animate the hand release after setting down the prop","state":"open","labels":[{"name":"motion"},{"name":"estimate:30m"}],"comments":2},
+ {"number":14,"title":"Add source-matched clicks and remove ghost footsteps","state":"open","labels":[{"name":"sound"},{"name":"estimate:15m"}],"comments":1},
+ {"number":15,"title":"Approve the final voiceover before recording","state":"open","labels":[{"name":"needs-approval"},{"name":"voice"},{"name":"estimate:15m"}],"comments":2},
+ {"number":16,"title":"Render the phone-friendly MP4 master","state":"open","labels":[{"name":"blocked"},{"name":"export"},{"name":"estimate:20m"}],"comments":0}
+]
